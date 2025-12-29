@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|c:\\users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|solutionrelative:obsl-form-zad\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|c:\\users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\controllers\\homecontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|solutionrelative:obsl-form-zad\\controllers\\homecontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|c:\\users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\views\\homecontroller1\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|solutionrelative:obsl-form-zad\\views\\homecontroller1\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|c:\\users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\views\\homecontroller1\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|solutionrelative:obsl-form-zad\\views\\homecontroller1\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|c:\\users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\views\\homecontroller1\\sukces.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|solutionrelative:obsl-form-zad\\views\\homecontroller1\\sukces.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|c:\\users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|solutionrelative:obsl-form-zad\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|c:\\users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|solutionrelative:obsl-form-zad\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|c:\\users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|solutionrelative:obsl-form-zad\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|c:\\users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|solutionrelative:obsl-form-zad\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|c:\\users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\obsl-form-zad.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|solutionrelative:obsl-form-zad\\obsl-form-zad.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|c:\\users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7494A4E0-B8A8-3D4F-DCEC-D619061A635C}|obsl-form-zad\\obsl-form-zad.csproj|solutionrelative:obsl-form-zad\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Models\\Class.cs",
+              "RelativeDocumentMoniker": "obsl-form-zad\\Models\\Class.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Models\\Class.cs",
+              "RelativeToolTip": "obsl-form-zad\\Models\\Class.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAzwBIAAACoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:02:56.17Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Sukces.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\HomeController1\\Sukces.cshtml",
+              "RelativeDocumentMoniker": "obsl-form-zad\\Views\\HomeController1\\Sukces.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\HomeController1\\Sukces.cshtml",
+              "RelativeToolTip": "obsl-form-zad\\Views\\HomeController1\\Sukces.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T16:57:12.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\HomeController1\\Create.cshtml",
+              "RelativeDocumentMoniker": "obsl-form-zad\\Views\\HomeController1\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\HomeController1\\Create.cshtml",
+              "RelativeToolTip": "obsl-form-zad\\Views\\HomeController1\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAEIAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T16:28:07.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\HomeController1\\Index.cshtml",
+              "RelativeDocumentMoniker": "obsl-form-zad\\Views\\HomeController1\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\HomeController1\\Index.cshtml",
+              "RelativeToolTip": "obsl-form-zad\\Views\\HomeController1\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T16:21:40.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Program.cs",
+              "RelativeDocumentMoniker": "obsl-form-zad\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Program.cs",
+              "RelativeToolTip": "obsl-form-zad\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:18:46.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "obsl-form-zad\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "obsl-form-zad\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T16:29:06.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController1.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Controllers\\HomeController1.cs",
+              "RelativeDocumentMoniker": "obsl-form-zad\\Controllers\\HomeController1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Controllers\\HomeController1.cs",
+              "RelativeToolTip": "obsl-form-zad\\Controllers\\HomeController1.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwDQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:12:47.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "obsl-form-zad\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "obsl-form-zad\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T16:28:30.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "obsl-form-zad",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\obsl-form-zad.csproj",
+              "RelativeDocumentMoniker": "obsl-form-zad\\obsl-form-zad.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\obsl-form-zad.csproj",
+              "RelativeToolTip": "obsl-form-zad\\obsl-form-zad.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-29T16:29:52.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "obsl-form-zad\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "obsl-form-zad\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T16:30:51.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\appsettings.json",
+              "RelativeDocumentMoniker": "obsl-form-zad\\appsettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\obsl-form-zad\\obsl-form-zad\\appsettings.json",
+              "RelativeToolTip": "obsl-form-zad\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T16:26:28.688Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
